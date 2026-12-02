@@ -10,6 +10,10 @@
 
 **Advanced Routing Integration | Selective Redistribution | Route Filtering | Network Services**
 
+<img src="Redistribution and EIGRP.png"
+     alt="EIGRP and OSPF Network Topology"
+     width="100%"/>
+
 </div>
 
 ---
